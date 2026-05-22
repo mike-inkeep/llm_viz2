@@ -1,0 +1,3 @@
+[mcp_servers.open-knowledge]
+command = "/Applications/Open Knowledge.app/Contents/Resources/cli/bin/ok.sh"
+args = [ "mcp" ]
